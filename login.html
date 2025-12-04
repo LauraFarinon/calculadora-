@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora IMC - Login</title>
+
+    <!-- Fonte Quicksand -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="logo">CALC IMC</div>
+        <nav class="menu">
+            <a href="login.html" class="ativo">Login</a>
+            <a href="index.html">O que é IMC?</a>
+            <a href="calculadora.html">Calculadora</a>
+        </nav>
+    </header>
+
+    <!-- Conteúdo central -->
+    <main class="principal">
+        <section class="login-container">
+            <h1 class="typewriter">CALCULADORA IMC</h1>
+            <h2>Login</h2>
+
+            <form action="processa_login.php" method="POST">
+                <input type="text" name="usuario" placeholder="Usuário">
+                <input type="password" name="senha" placeholder="Senha">
+                <button type="button" onclick="window.location.href='index.html'">Entrar</button>
+
+            </form>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <p>© 2025 Calculadora IMC.</p>
+        <p>Desenvolvido por Laura Farinon</p>
+    </footer>
+</body>
+</html>
